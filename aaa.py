@@ -1,1 +1,1 @@
-print("je suis fatigué")
+print("je suis fatigue")
